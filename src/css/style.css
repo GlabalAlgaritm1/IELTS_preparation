@@ -1,0 +1,11 @@
+.text-14xl{
+    font-size: 10rem;
+    line-height: 1;
+}
+.speaking-text {
+    transform: rotate(-45deg);
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    letter-spacing: 2px;
+  }
+  
